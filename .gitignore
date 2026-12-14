@@ -1,0 +1,13 @@
+/target/
+/work/
+history/
+preferences.json
+english/
+parakeet/
+model/
+*.dll
+*.exe
+*.o
+*.zip
+*.part
+*.wav
